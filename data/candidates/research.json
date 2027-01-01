@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
   "provider": "crossref",
-  "checkedAt": "2026-12-02T06:58:35.542Z",
-  "requests": 11,
+  "checkedAt": "2027-01-01T17:28:59.493Z",
+  "requests": 10,
   "captures": [
     {
       "topic": "efficiency",
       "query": "energy efficient large language model inference",
-      "requestUrl": "https://api.crossref.org/works?query.title=energy+efficient+large+language+model+inference&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=energy+efficient+large+language+model+inference&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
         {
           "DOI": "10.64252/qwxkxm32",
@@ -107,42 +107,8 @@
     {
       "topic": "safety",
       "query": "artificial intelligence safety red teaming",
-      "requestUrl": "https://api.crossref.org/works?query.title=artificial+intelligence+safety+red+teaming&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=artificial+intelligence+safety+red+teaming&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
-        {
-          "DOI": "10.63813/mdvh6041",
-          "title": [
-            "Red Teaming artificial intelligence for social good - The PLAYBOOK"
-          ],
-          "type": "edited-book",
-          "published": {
-            "date-parts": [
-              [
-                2025,
-                7,
-                1
-              ]
-            ]
-          },
-          "published-print": {
-            "date-parts": [
-              [
-                2025,
-                7,
-                1
-              ]
-            ]
-          },
-          "published-online": {
-            "date-parts": [
-              [
-                2025,
-                7,
-                1
-              ]
-            ]
-          }
-        },
         {
           "DOI": "10.1007/978-3-031-60215-3_13",
           "title": [
@@ -178,6 +144,40 @@
           ]
         },
         {
+          "DOI": "10.63813/mdvh6041",
+          "title": [
+            "Red Teaming artificial intelligence for social good - The PLAYBOOK"
+          ],
+          "type": "edited-book",
+          "published": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                1
+              ]
+            ]
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                1
+              ]
+            ]
+          },
+          "published-online": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                1
+              ]
+            ]
+          }
+        },
+        {
           "DOI": "10.1016/j.jnr.2026.09.002",
           "title": [
             "Red teaming generative artificial intelligence in nursing education: A risk-based audit"
@@ -186,16 +186,16 @@
           "published": {
             "date-parts": [
               [
-                2026,
-                10
+                2027,
+                1
               ]
             ]
           },
           "published-print": {
             "date-parts": [
               [
-                2026,
-                10
+                2027,
+                1
               ]
             ]
           },
@@ -208,7 +208,7 @@
     {
       "topic": "privacy",
       "query": "differential privacy machine learning",
-      "requestUrl": "https://api.crossref.org/works?query.title=differential+privacy+machine+learning&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=differential+privacy+machine+learning&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
         {
           "DOI": "10.1201/9781003185284-9",
@@ -299,7 +299,7 @@
     {
       "topic": "interpretability",
       "query": "mechanistic interpretability language models",
-      "requestUrl": "https://api.crossref.org/works?query.title=mechanistic+interpretability+language+models&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=mechanistic+interpretability+language+models&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
         {
           "DOI": "10.3233/faia260476",
@@ -387,7 +387,7 @@
     {
       "topic": "provenance",
       "query": "content provenance artificial intelligence copyright",
-      "requestUrl": "https://api.crossref.org/works?query.title=content+provenance+artificial+intelligence+copyright&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=content+provenance+artificial+intelligence+copyright&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
         {
           "DOI": "10.1007/978-3-031-86813-9_12",
@@ -485,7 +485,7 @@
     {
       "topic": "accessibility",
       "query": "artificial intelligence assistive technology accessibility",
-      "requestUrl": "https://api.crossref.org/works?query.title=artificial+intelligence+assistive+technology+accessibility&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=artificial+intelligence+assistive+technology+accessibility&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
         {
           "DOI": "10.4324/9781003603474-35",
@@ -544,7 +544,7 @@
           ]
         },
         {
-          "DOI": "10.54941/ahfe1005973",
+          "DOI": "10.54941/ahfe1004607",
           "title": [
             "Accessibility, Assistive Technology and Digital Environments"
           ],
@@ -552,14 +552,14 @@
           "published": {
             "date-parts": [
               [
-                2025
+                2024
               ]
             ]
           },
           "published-online": {
             "date-parts": [
               [
-                2025
+                2024
               ]
             ]
           },
@@ -572,7 +572,7 @@
     {
       "topic": "creative-collaboration",
       "query": "human AI creative collaboration",
-      "requestUrl": "https://api.crossref.org/works?query.title=human+AI+creative+collaboration&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=human+AI+creative+collaboration&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
         {
           "DOI": "10.5220/0013622300004664",
@@ -664,8 +664,24 @@
     {
       "topic": "environment",
       "query": "data center water energy environmental mitigation",
-      "requestUrl": "https://api.crossref.org/works?query.title=data+center+water+energy+environmental+mitigation&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=data+center+water+energy+environmental+mitigation&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
+        {
+          "DOI": "10.22541/essoar.15014288/v1",
+          "title": [
+            "Data center water-energy impact tool"
+          ],
+          "type": "posted-content",
+          "published": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                17
+              ]
+            ]
+          }
+        },
         {
           "DOI": "10.1007/s12053-022-10078-1",
           "title": [
@@ -726,41 +742,13 @@
           "container-title": [
             "IEEE Micro"
           ]
-        },
-        {
-          "DOI": "10.17509/coelite.v5i1.98157",
-          "title": [
-            "Double Proxy Architecture for Data Center DDoS Mitigation"
-          ],
-          "type": "journal-article",
-          "published": {
-            "date-parts": [
-              [
-                2026,
-                4,
-                30
-              ]
-            ]
-          },
-          "published-online": {
-            "date-parts": [
-              [
-                2026,
-                4,
-                30
-              ]
-            ]
-          },
-          "container-title": [
-            "Journal of Computer Engineering, Electronics and Information Technology"
-          ]
         }
       ]
     },
     {
       "topic": "public-interest",
       "query": "public interest artificial intelligence governance",
-      "requestUrl": "https://api.crossref.org/works?query.title=public+interest+artificial+intelligence+governance&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-12-02&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
+      "requestUrl": "https://api.crossref.org/works?query.title=public+interest+artificial+intelligence+governance&rows=3&filter=from-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2027-01-01&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Ccontainer-title",
       "items": [
         {
           "DOI": "10.52058/2786-5274-2024-3(31)-73-81",
@@ -850,6 +838,54 @@
   "publications": [
     {
       "schemaVersion": "1.0.0",
+      "id": "paper-11e496317d3b43af",
+      "kind": "publication",
+      "title": "Red teaming generative artificial intelligence in nursing education: A risk-based audit",
+      "doi": "10.1016/j.jnr.2026.09.002",
+      "url": "https://doi.org/10.1016/j.jnr.2026.09.002",
+      "sourceId": "crossref",
+      "publicationDate": "2027-01-01",
+      "publicationDatePrecision": "month",
+      "publicationType": "journal-article",
+      "venue": "Journal of Nursing Regulation",
+      "topics": [
+        "safety"
+      ],
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
+      "peerReview": "unverified",
+      "review": {
+        "status": "metadata_checked",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
+        "humanReviewedAt": null,
+        "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
+      }
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "paper-2247e0b511159cd9",
+      "kind": "publication",
+      "title": "Data center water-energy impact tool",
+      "doi": "10.22541/essoar.15014288/v1",
+      "url": "https://doi.org/10.22541/essoar.15014288/v1",
+      "sourceId": "crossref",
+      "publicationDate": "2026-12-17",
+      "publicationDatePrecision": "day",
+      "publicationType": "posted-content",
+      "venue": "Venue not supplied",
+      "topics": [
+        "environment"
+      ],
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
+      "peerReview": "unverified",
+      "review": {
+        "status": "metadata_checked",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
+        "humanReviewedAt": null,
+        "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
+      }
+    },
+    {
+      "schemaVersion": "1.0.0",
       "id": "paper-b39f059e7efcc528",
       "kind": "publication",
       "title": "On Artificial Intelligence as Assistive Technology in Archaeological Scholarship",
@@ -863,35 +899,11 @@
       "topics": [
         "accessibility"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
-        "humanReviewedAt": null,
-        "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
-      }
-    },
-    {
-      "schemaVersion": "1.0.0",
-      "id": "paper-11e496317d3b43af",
-      "kind": "publication",
-      "title": "Red teaming generative artificial intelligence in nursing education: A risk-based audit",
-      "doi": "10.1016/j.jnr.2026.09.002",
-      "url": "https://doi.org/10.1016/j.jnr.2026.09.002",
-      "sourceId": "crossref",
-      "publicationDate": "2026-10-01",
-      "publicationDatePrecision": "month",
-      "publicationType": "journal-article",
-      "venue": "Journal of Nursing Regulation",
-      "topics": [
-        "safety"
-      ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
-      "peerReview": "unverified",
-      "review": {
-        "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -911,11 +923,11 @@
       "topics": [
         "creative-collaboration"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -935,11 +947,11 @@
       "topics": [
         "accessibility"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -959,11 +971,11 @@
       "topics": [
         "public-interest"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -983,35 +995,11 @@
       "topics": [
         "interpretability"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
-        "humanReviewedAt": null,
-        "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
-      }
-    },
-    {
-      "schemaVersion": "1.0.0",
-      "id": "paper-d98620454bd46040",
-      "kind": "publication",
-      "title": "Double Proxy Architecture for Data Center DDoS Mitigation",
-      "doi": "10.17509/coelite.v5i1.98157",
-      "url": "https://doi.org/10.17509/coelite.v5i1.98157",
-      "sourceId": "crossref",
-      "publicationDate": "2026-04-30",
-      "publicationDatePrecision": "day",
-      "publicationType": "journal-article",
-      "venue": "Journal of Computer Engineering, Electronics and Information Technology",
-      "topics": [
-        "environment"
-      ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
-      "peerReview": "unverified",
-      "review": {
-        "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1031,11 +1019,11 @@
       "topics": [
         "privacy"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1055,11 +1043,11 @@
       "topics": [
         "environment"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1079,11 +1067,11 @@
       "topics": [
         "interpretability"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1103,11 +1091,11 @@
       "topics": [
         "creative-collaboration"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1127,11 +1115,11 @@
       "topics": [
         "interpretability"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1151,11 +1139,11 @@
       "topics": [
         "efficiency"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1175,11 +1163,11 @@
       "topics": [
         "privacy"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1199,11 +1187,11 @@
       "topics": [
         "safety"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1223,11 +1211,11 @@
       "topics": [
         "efficiency"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1247,11 +1235,11 @@
       "topics": [
         "efficiency"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1271,35 +1259,11 @@
       "topics": [
         "creative-collaboration"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
-        "humanReviewedAt": null,
-        "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
-      }
-    },
-    {
-      "schemaVersion": "1.0.0",
-      "id": "paper-8d6ec199159d9923",
-      "kind": "publication",
-      "title": "Accessibility, Assistive Technology and Digital Environments",
-      "doi": "10.54941/ahfe1005973",
-      "url": "https://doi.org/10.54941/ahfe1005973",
-      "sourceId": "crossref",
-      "publicationDate": "2025-01-01",
-      "publicationDatePrecision": "year",
-      "publicationType": "other",
-      "venue": "AHFE International",
-      "topics": [
-        "accessibility"
-      ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
-      "peerReview": "unverified",
-      "review": {
-        "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1319,11 +1283,11 @@
       "topics": [
         "provenance"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1343,11 +1307,11 @@
       "topics": [
         "public-interest"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1367,11 +1331,11 @@
       "topics": [
         "privacy"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1391,11 +1355,11 @@
       "topics": [
         "public-interest"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1415,11 +1379,11 @@
       "topics": [
         "provenance"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1439,11 +1403,35 @@
       "topics": [
         "safety"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
+        "humanReviewedAt": null,
+        "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
+      }
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "paper-ca71335fef2ba3e2",
+      "kind": "publication",
+      "title": "Accessibility, Assistive Technology and Digital Environments",
+      "doi": "10.54941/ahfe1004607",
+      "url": "https://doi.org/10.54941/ahfe1004607",
+      "sourceId": "crossref",
+      "publicationDate": "2024-01-01",
+      "publicationDatePrecision": "year",
+      "publicationType": "other",
+      "venue": "AHFE International",
+      "topics": [
+        "accessibility"
+      ],
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
+      "peerReview": "unverified",
+      "review": {
+        "status": "metadata_checked",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1463,11 +1451,11 @@
       "topics": [
         "environment"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
@@ -1487,15 +1475,15 @@
       "topics": [
         "provenance"
       ],
-      "retrievedAt": "2026-12-02T06:58:35.542Z",
+      "retrievedAt": "2027-01-01T17:28:59.493Z",
       "peerReview": "unverified",
       "review": {
         "status": "metadata_checked",
-        "checkedAt": "2026-12-02T06:58:35.542Z",
+        "checkedAt": "2027-01-01T17:28:59.493Z",
         "humanReviewedAt": null,
         "note": "Crossref bibliographic metadata only. Peer review, full text, findings, and topical relevance require human assessment. Partial dates use the first day of the supplied period."
       }
     }
   ],
-  "contentHash": "5d3bccece3449967cda122d502edc32c73c781bfdc08ee131935c78aa3e84299"
+  "contentHash": "da984d8bd086b333bc8e4f53b3860b99d0fd529a53ccc4cbcd00f938d74697cf"
 }
